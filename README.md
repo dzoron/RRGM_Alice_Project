@@ -207,6 +207,12 @@ The guiding rule is:
 
 **lyric skin, structural spine**
 
+## Open architecture concepts
+
+- [Alice Future Notes](Alice%20Future%20Notes.md) — corpus protection and the original Contract-Key Handshake.
+- [Specialized Predictive Agent Architecture](SPECIALIZED_PREDICTIVE_AGENTS.md) — local specialist roles and synthesis.
+- [The Negotiated Information Boundary](NEGOTIATED_INFORMATION_BOUNDARY.md) — local-first personal data control, bilateral agent negotiation, and independent capability enforcement (proposal).
+
 ## License
 
 MIT
